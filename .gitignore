@@ -1,0 +1,10 @@
+.env
+*.env
+check_key.py
+check_cuda.py
+history.txt
+logs/
+__pycache__/
+*.wav
+.pytest_cache/
+.vscode/

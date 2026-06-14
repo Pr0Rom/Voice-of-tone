@@ -1,0 +1,24 @@
+{
+  "hotkeys": {
+    "start_stop_recording": "ctrl+shift+space",
+    "cancel_recording": "ctrl+shift+x",
+    "toggle_ai_correction": "ctrl+shift+a"
+  },
+  "language": {
+    "input": "uk",
+    "output": "uk"
+  },
+  "ai_correction": {
+    "enabled": true,
+    "prompt_template": "Виправ граматику та пунктуацію тексту, зберігши оригінальний зміст та стиль. Поверни лише виправлений текст без пояснень: {text}"
+  },
+  "clipboard": {
+    "auto_paste": true,
+    "paste_delay_ms": 150,
+    "save_history": true
+  },
+  "ui": {
+    "notifications": true,
+    "log_level": "INFO"
+  }
+}

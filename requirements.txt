@@ -1,0 +1,24 @@
+# Voice of Tone — Dependencies
+
+# AI correction (new official SDK, replaces deprecated google-generativeai)
+google-genai>=1.0.0
+
+# Hotkeys
+keyboard>=0.13.5
+pynput>=1.7.6
+
+# Clipboard
+pyperclip>=1.8.2
+
+# System tray
+pystray>=0.19.4
+Pillow>=10.0.0
+
+# Audio recording
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Config / env
+python-dotenv>=1.0.0
